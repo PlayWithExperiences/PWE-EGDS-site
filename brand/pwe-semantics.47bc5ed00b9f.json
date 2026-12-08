@@ -1,0 +1,112 @@
+{
+  "$description": "PWE v0.5 标签语义合同：7 级语义 tone 与全站标准状态字典。只复用现行 v0.5 色板，不新增色相。下游只读取本文件，禁止在项目里私造状态色。",
+  "version": "v0.5",
+  "governance": {
+    "rule": "不同生命周期或核对状态禁止复用同一静态标签样式。",
+    "detail": "标签先按语义选 tone，再由 data-tone 取共享样式；不得为 published、draft、local_only、inactive 等不同状态硬编码同一个徽章类。同一 tone 可承载语义相同的状态，但文字必须仍显示具体状态名。",
+    "enforcement": [
+      "tokens/pwe-components.css 是标签、按钮、折叠与状态卡的唯一基础组件真源",
+      "tools/audit-brand.py 巡检写死单一 badge 类的反模式",
+      "新状态先登记到本文件 states，再在下游引用"
+    ],
+    "source": "tokens/pwe.css"
+  },
+  "tones": {
+    "positive": {
+      "label": "正向",
+      "fg": "--pwe-success",
+      "soft": "--pwe-success-soft",
+      "border": "--pwe-success",
+      "usage": "在线、发布、通过、对齐；表示事情已成立或核对已通过。"
+    },
+    "active": {
+      "label": "活跃",
+      "fg": "--pwe-aurora",
+      "soft": "--pwe-aurora-soft",
+      "border": "--pwe-aurora",
+      "usage": "活跃、运行中、当前筛选；表示正在发生或当前被选中。"
+    },
+    "info": {
+      "label": "信息",
+      "fg": "--pwe-info",
+      "soft": "--pwe-info-soft",
+      "border": "--pwe-info",
+      "usage": "客观、仅本地、范围标识、纯提示；不表示好坏，也不替代 active。"
+    },
+    "warning": {
+      "label": "警示",
+      "fg": "--pwe-warning",
+      "soft": "--pwe-warning-soft",
+      "border": "--pwe-warning",
+      "usage": "草稿、待改进、部分对齐、需注意；表示尚未完成但仍可继续。"
+    },
+    "danger": {
+      "label": "危险",
+      "fg": "--pwe-danger",
+      "soft": "--pwe-danger-soft",
+      "border": "--pwe-danger",
+      "usage": "待接入、失败、错误、缺资源；表示当前不可用或已失败。"
+    },
+    "muted": {
+      "label": "弱化",
+      "fg": "--pwe-ink-3",
+      "soft": "--pwe-surface-2",
+      "border": "--pwe-line",
+      "usage": "已停用、未排期、已归档、未知；表示不参与当前判断的存量信息。"
+    },
+    "focus": {
+      "label": "焦点",
+      "fg": "--pwe-star",
+      "soft": "--pwe-star-soft",
+      "border": "--pwe-star",
+      "usage": "待拍板、待审批；全站独占，只给需要本人决定的焦点。"
+    }
+  },
+  "states": {
+    "published": { "tone": "positive", "label": "已发布" },
+    "aligned": { "tone": "positive", "label": "v0.5 已对齐" },
+    "passed": { "tone": "positive", "label": "已通过" },
+    "ok": { "tone": "positive", "label": "正常" },
+    "active": { "tone": "active", "label": "活跃" },
+    "running": { "tone": "active", "label": "运行中" },
+    "syncing": { "tone": "active", "label": "同步中" },
+    "interrupted": { "tone": "warning", "label": "被打断" },
+    "conflict": { "tone": "warning", "label": "状态已变化" },
+    "local_only": { "tone": "info", "label": "仅本地" },
+    "queued": { "tone": "info", "label": "待同步" },
+    "offline": { "tone": "info", "label": "离线" },
+    "info": { "tone": "info", "label": "提示" },
+    "draft": { "tone": "warning", "label": "对照草稿" },
+    "needs_changes": { "tone": "warning", "label": "待改进" },
+    "partial": { "tone": "warning", "label": "部分对齐" },
+    "warn": { "tone": "warning", "label": "需注意" },
+    "missing": { "tone": "danger", "label": "待接入" },
+    "error": { "tone": "danger", "label": "异常" },
+    "failed": { "tone": "danger", "label": "失败" },
+    "inactive": { "tone": "muted", "label": "已停用" },
+    "retired": { "tone": "muted", "label": "已停用" },
+    "not_scheduled": { "tone": "muted", "label": "未排期" },
+    "archived": { "tone": "muted", "label": "已归档" },
+    "unknown": { "tone": "muted", "label": "未知" },
+    "awaiting_decision": { "tone": "focus", "label": "待拍板" },
+    "pending": { "tone": "focus", "label": "待拍板" }
+  },
+  "reviewStates": {
+    "aligned": { "tone": "positive", "label": "v0.5 已对齐" },
+    "passed": { "tone": "positive", "label": "已通过" },
+    "ok": { "tone": "positive", "label": "正常" },
+    "needs_changes": { "tone": "warning", "label": "待改进" },
+    "partial": { "tone": "warning", "label": "部分对齐" },
+    "not_scheduled": { "tone": "muted", "label": "未排期" },
+    "archived": { "tone": "muted", "label": "已归档" },
+    "awaiting_decision": { "tone": "focus", "label": "待拍板" },
+    "pending": { "tone": "focus", "label": "待拍板" },
+    "unknown": { "tone": "muted", "label": "未知" }
+  },
+  "groups": {
+    "siteStatus": ["published", "draft", "local_only", "inactive"],
+    "brandReview": ["aligned", "needs_changes", "partial", "not_scheduled", "awaiting_decision"],
+    "projectSync": ["aligned", "partial", "missing", "failed", "unknown"],
+    "toneOrder": ["positive", "active", "info", "warning", "danger", "muted", "focus"]
+  }
+}

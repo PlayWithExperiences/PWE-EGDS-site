@@ -1,0 +1,322 @@
+{
+  "version": 1,
+  "methodology": "0.3",
+  "publisher": "無涘 / Play With Experiences",
+  "scope": "Selected public atlas records. Each relation reads from → type → to. The bilingual guide summarizes the case. Quoted excerpts come from the cited source entry. Test any proposed effect in your own play context.",
+  "terms": [
+    {
+      "id": "n-ca496cef07f6",
+      "title": {
+        "zh": "神秘海域4 海边的塔",
+        "en": "puzzle"
+      },
+      "source_name": "2024-0424-0138 神秘海域4 海边的塔 puzzle",
+      "category": "references",
+      "url": "https://playwithexperiences.github.io/PWE-EGDS-site/#/entry/n-ca496cef07f6",
+      "card_url": "https://playwithexperiences.github.io/PWE-EGDS-site/cards/n-ca496cef07f6.json",
+      "source_sha256": "0c85cfb84f2fd50a541a4dc7ad669781867697ab35b622d52404ab75c58ac3a2"
+    },
+    {
+      "id": "n-9388c8f15555",
+      "title": {
+        "zh": "gameplay & mechanics",
+        "en": "gameplay & mechanics"
+      },
+      "source_name": "exploration - gameplay & mechanics",
+      "category": "feelings",
+      "url": "https://playwithexperiences.github.io/PWE-EGDS-site/#/entry/n-9388c8f15555",
+      "card_url": "https://playwithexperiences.github.io/PWE-EGDS-site/cards/n-9388c8f15555.json",
+      "source_sha256": "454a2de33c69ecdd2f16e3f6641093af612e78a3683b7132417a42d168309c90"
+    },
+    {
+      "id": "n-0b28f50cfef0",
+      "title": {
+        "zh": "探索",
+        "en": "exploration"
+      },
+      "source_name": "subjective feeling - 探索 exploration",
+      "category": "feelings",
+      "url": "https://playwithexperiences.github.io/PWE-EGDS-site/#/entry/n-0b28f50cfef0",
+      "card_url": "https://playwithexperiences.github.io/PWE-EGDS-site/cards/n-0b28f50cfef0.json",
+      "source_sha256": "420fa02d66e920a5960d90b4691c9b2819931afe07463363e425023d81290f4c"
+    },
+    {
+      "id": "n-dadd62de7138",
+      "title": {
+        "zh": "好奇",
+        "en": "curiosity"
+      },
+      "source_name": "subjective feeling - 好奇 curiosity",
+      "category": "feelings",
+      "url": "https://playwithexperiences.github.io/PWE-EGDS-site/#/entry/n-dadd62de7138",
+      "card_url": "https://playwithexperiences.github.io/PWE-EGDS-site/cards/n-dadd62de7138.json",
+      "source_sha256": "7c4966400f5708412a01ce678bb903a5564ae7eccba69a691ced432d08f70e8a"
+    },
+    {
+      "id": "n-0c0400c00cb6",
+      "title": {
+        "zh": "未知",
+        "en": "unknown"
+      },
+      "source_name": "objective reason - 未知 unknown",
+      "category": "factors",
+      "url": "https://playwithexperiences.github.io/PWE-EGDS-site/#/entry/n-0c0400c00cb6",
+      "card_url": "https://playwithexperiences.github.io/PWE-EGDS-site/cards/n-0c0400c00cb6.json",
+      "source_sha256": "231d5aee4b924e96e2c8089e1bce8ba5e56ad3343e91d70cbc89cd8acf717c2b"
+    },
+    {
+      "id": "n-798affb361f4",
+      "title": {
+        "zh": "有意义的选择",
+        "en": "meaningful choice"
+      },
+      "source_name": "subjective feeling - 有意义的选择 meaningful choice",
+      "category": "feelings",
+      "url": "https://playwithexperiences.github.io/PWE-EGDS-site/#/entry/n-798affb361f4",
+      "card_url": "https://playwithexperiences.github.io/PWE-EGDS-site/cards/n-798affb361f4.json",
+      "source_sha256": "30649fe6c0c3bfd11552d0146763a24aea52e6f9b5798e1716be14f0b0510800"
+    },
+    {
+      "id": "n-231e2a897c28",
+      "title": {
+        "zh": "无意义选择",
+        "en": "meaningless choice"
+      },
+      "source_name": "subjective feeling - 无意义选择 meaningless choice",
+      "category": "feelings",
+      "url": "https://playwithexperiences.github.io/PWE-EGDS-site/#/entry/n-231e2a897c28",
+      "card_url": "https://playwithexperiences.github.io/PWE-EGDS-site/cards/n-231e2a897c28.json",
+      "source_sha256": "b3c4f0efbd2af4b86c00c2452773b655cbae0212458d52705b3c90172dcd9bf8"
+    },
+    {
+      "id": "n-890589296f03",
+      "title": {
+        "zh": "emotional experience - 兴趣",
+        "en": "interest"
+      },
+      "source_name": "emotional experience - 兴趣 interest",
+      "category": "references",
+      "url": "https://playwithexperiences.github.io/PWE-EGDS-site/#/entry/n-890589296f03",
+      "card_url": "https://playwithexperiences.github.io/PWE-EGDS-site/cards/n-890589296f03.json",
+      "source_sha256": "d2d95d660441a9920d97285f307bc64971a9be821c7c734f4acd073a3b6129f4"
+    },
+    {
+      "id": "n-60abd7f67104",
+      "title": {
+        "zh": "解谜玩法",
+        "en": "puzzle"
+      },
+      "source_name": "gameplay & challenge - 解谜玩法 puzzle",
+      "category": "levers",
+      "url": "https://playwithexperiences.github.io/PWE-EGDS-site/#/entry/n-60abd7f67104",
+      "card_url": "https://playwithexperiences.github.io/PWE-EGDS-site/cards/n-60abd7f67104.json",
+      "source_sha256": "877f96d66d75dcbc2a8ddddef247f24b9badd2dd3ee1534ebe0c9653cdf34d37"
+    },
+    {
+      "id": "n-505679d66bd3",
+      "title": {
+        "zh": "养成验证",
+        "en": "progression validation"
+      },
+      "source_name": "gameplay & challenge - 养成验证 progression validation",
+      "category": "levers",
+      "url": "https://playwithexperiences.github.io/PWE-EGDS-site/#/entry/n-505679d66bd3",
+      "card_url": "https://playwithexperiences.github.io/PWE-EGDS-site/cards/n-505679d66bd3.json",
+      "source_sha256": "996d0ea08e93eb8532059cb612fc871674db0303647f131c6e7f9269a99974b1"
+    },
+    {
+      "id": "n-92e0d9e4364a",
+      "title": {
+        "zh": "risk and reward - reward",
+        "en": "risk and reward - reward"
+      },
+      "source_name": "risk and reward - reward",
+      "category": "references",
+      "url": "https://playwithexperiences.github.io/PWE-EGDS-site/#/entry/n-92e0d9e4364a",
+      "card_url": "https://playwithexperiences.github.io/PWE-EGDS-site/cards/n-92e0d9e4364a.json",
+      "source_sha256": "b4e3f9dd9f0699bc37ff325175d7fec8bf4841fe5d73add94dbdaff9a033f6c4"
+    },
+    {
+      "id": "n-65ba8dcbc59f",
+      "title": {
+        "zh": "boss fight",
+        "en": "boss fight"
+      },
+      "source_name": "gameplay & challenge - boss fight",
+      "category": "levers",
+      "url": "https://playwithexperiences.github.io/PWE-EGDS-site/#/entry/n-65ba8dcbc59f",
+      "card_url": "https://playwithexperiences.github.io/PWE-EGDS-site/cards/n-65ba8dcbc59f.json",
+      "source_sha256": "c1814eae6b1941522a1ae390189aa09691e7a7359e7f238a4eff47fa19e8c872"
+    },
+    {
+      "id": "n-e3e8d35b57dc",
+      "title": {
+        "zh": "risk and reward - risk",
+        "en": "risk and reward - risk"
+      },
+      "source_name": "risk and reward - risk",
+      "category": "references",
+      "url": "https://playwithexperiences.github.io/PWE-EGDS-site/#/entry/n-e3e8d35b57dc",
+      "card_url": "https://playwithexperiences.github.io/PWE-EGDS-site/cards/n-e3e8d35b57dc.json",
+      "source_sha256": "e1e034c055b4ab43779a1befebe08141086ffca83b6b5d316a0407ed20bbbf83"
+    },
+    {
+      "id": "n-f400a454443a",
+      "title": {
+        "zh": "满足",
+        "en": "satisfying"
+      },
+      "source_name": "subjective feeling - 满足 satisfying",
+      "category": "feelings",
+      "url": "https://playwithexperiences.github.io/PWE-EGDS-site/#/entry/n-f400a454443a",
+      "card_url": "https://playwithexperiences.github.io/PWE-EGDS-site/cards/n-f400a454443a.json",
+      "source_sha256": "b0042f7ef5ce72716cdc6d522665a80d73c22b19c2d1cdaeff00a2bb39decdfe"
+    }
+  ],
+  "chains": [
+    {
+      "id": "exploration",
+      "original": "https://medill-east.github.io/2024/04/28/20240428-emotional-game-design-system-2-intrinsic-feeling-exploration/",
+      "guide": {
+        "zh": {
+          "title": "探索，从好奇出发。",
+          "question": "当玩家说“我想再往前走一点”，他想发现的究竟是什么？",
+          "summary": "从“想知道”出发，区分对规则的探索和对内容的探索，再寻找玩法、叙事与美学的共同作用。",
+          "steps": [
+            "观察一个想继续探寻的片段",
+            "辨析探索感与好奇心",
+            "追问哪些内容仍然未知",
+            "寻找揭示线索的玩法与表现手段"
+          ]
+        },
+        "en": {
+          "title": "Exploration begins with curiosity.",
+          "question": "When a player wants to go a little further, what do they hope to discover?",
+          "summary": "Begin with wanting to know. Distinguish the exploration of rules from the discovery of content, then consider gameplay, narrative, and aesthetics together.",
+          "steps": [
+            "Notice a passage of wanting to discover",
+            "Distinguish exploration and curiosity",
+            "Ask what remains unknown",
+            "Find ways to reveal clues through play and presentation"
+          ]
+        }
+      },
+      "relations": [
+        {
+          "from": "n-9388c8f15555",
+          "type": "have example",
+          "to": "n-ca496cef07f6"
+        },
+        {
+          "from": "n-ca496cef07f6",
+          "type": "contributes to",
+          "to": "n-0b28f50cfef0"
+        },
+        {
+          "from": "n-0b28f50cfef0",
+          "type": "driven by",
+          "to": "n-dadd62de7138"
+        },
+        {
+          "from": "n-dadd62de7138",
+          "type": "caused by",
+          "to": "n-0c0400c00cb6"
+        },
+        {
+          "from": "n-dadd62de7138",
+          "type": "enhanced by",
+          "to": "n-798affb361f4"
+        },
+        {
+          "from": "n-798affb361f4",
+          "type": "opposes",
+          "to": "n-231e2a897c28"
+        },
+        {
+          "from": "n-0b28f50cfef0",
+          "type": "contributes to",
+          "to": "n-890589296f03"
+        },
+        {
+          "from": "n-9388c8f15555",
+          "type": "supported by",
+          "to": "n-60abd7f67104"
+        }
+      ],
+      "source_excerpts": [
+        {
+          "source": "n-798affb361f4",
+          "quote": "让每一个抉择都产生可感的后果"
+        },
+        {
+          "source": "n-890589296f03",
+          "quote": "轻微的好奇心 Mild sense of curiosity"
+        }
+      ]
+    },
+    {
+      "id": "boss-fight",
+      "original": "https://medill-east.github.io/2024/11/23/20241123-emotional-game-design-system-3-boss-fight-design-structure/",
+      "guide": {
+        "zh": {
+          "title": "先问体验，再设计 BOSS。",
+          "question": "我们想让玩家经历什么，而不只是让 BOSS 拥有什么技能？",
+          "summary": "把“从哪里开始做一个 BOSS”变成一组可以回答的设计问题，为后续故事板和战斗细化建立起点。",
+          "steps": [
+            "先确定期望的体验段落",
+            "明确希望唤起的感受",
+            "推导需要的情境与关系",
+            "细化玩法、叙事与美学"
+          ]
+        },
+        "en": {
+          "title": "Ask about experience before the boss.",
+          "question": "What should the player experience, beyond the abilities a boss should have?",
+          "summary": "Turn “where do I start designing a boss?” into questions that can be answered, creating a foundation for storyboards and encounter design.",
+          "steps": [
+            "Define the intended experience passage",
+            "Identify intended feelings",
+            "Infer the situations and relationships needed",
+            "Develop gameplay, narrative, and aesthetics"
+          ]
+        }
+      },
+      "relations": [
+        {
+          "from": "n-92e0d9e4364a",
+          "type": "including",
+          "to": "n-505679d66bd3"
+        },
+        {
+          "from": "n-505679d66bd3",
+          "type": "contributes to",
+          "to": "n-65ba8dcbc59f"
+        },
+        {
+          "from": "n-e3e8d35b57dc",
+          "type": "contributes to",
+          "to": "n-65ba8dcbc59f"
+        },
+        {
+          "from": "n-92e0d9e4364a",
+          "type": "contributes to",
+          "to": "n-f400a454443a"
+        }
+      ],
+      "source_excerpts": [
+        {
+          "source": "n-505679d66bd3",
+          "quote": "What is the current progression & player skill level?"
+        },
+        {
+          "source": "n-e3e8d35b57dc",
+          "quote": "Can player fail, and what does that mean?"
+        },
+        {
+          "source": "n-65ba8dcbc59f",
+          "quote": "Which intrinsic feelings are the experience pillar of this boss fight?"
+        }
+      ]
+    }
+  ]
+}

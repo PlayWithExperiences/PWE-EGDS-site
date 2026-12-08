@@ -1,0 +1,10 @@
+# EGDS · Experiential Game Design System
+
+> Use EGDS to trace a play moment or turn a design intention into a change and a playtest. By 無涘 / Play With Experiences.
+
+- [EGDS skill](./SKILL.md) — Use this file with the designer's account of a play moment, idea, or intended experience. Follow the instructions in the designer's language.
+- [Public reference cards](./references.json) — Bilingual cases, directed source relations, and links to the source entries.
+
+To read one atlas entry, take the ID after `#/entry/` and request `./cards/<id>.json`. Each card contains the complete published record, including its original source hash and directed links. For example, [exploration](./cards/n-0b28f50cfef0.json) points to [curiosity](./cards/n-dadd62de7138.json) with the relation `driven by`. Resolve other link targets by ID in the same directory. Resolve drawing paths from the site root.
+
+给 AI 这份技能和一段试玩记录，就可以用中文讨论下一版改什么、怎么验证。
