@@ -58,7 +58,7 @@ export const text = {
         "通过感受、理解、归因与重构，组织体验形态、主观感受、感受诱因和设计杠杆，支持游戏体验的分析与设计。"
       ]
     ],
-    "north": "为自己，也为相似的人，创造发现自身阴影、进一步认识自己的机会。",
+    "north": "为了自己和相似的人，创造通过游戏更好地认识自己的机会。",
     "northLabel": "北极星 / NORTH STAR",
     "systemTitle": "从体验形态深入到设计杠杆。",
     "systemSub": "沿四层内容逐步深入，对应感受、理解、归因与重构。",
@@ -281,7 +281,7 @@ export const text = {
         "Through perception, understanding, attribution, and reconstruction, organize experience forms, subjective feelings, eliciting factors, and design levers to support game analysis and design."
       ]
     ],
-    "north": "Create opportunities for myself and others like me to discover our own shadows and understand ourselves more deeply.",
+    "north": "Create opportunities for myself and people like me to know ourselves better through games.",
     "northLabel": "THE NORTH STAR",
     "systemTitle": "From experience form to design levers.",
     "systemSub": "Move through four layers of content, alongside perception, understanding, attribution, and reconstruction.",

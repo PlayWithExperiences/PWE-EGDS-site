@@ -368,3 +368,88 @@
     animation: none;
   }
 }
+
+/* ── 子品牌顶栏锁排 ─────────────────────────────────────── */
+/* 空间充足展示「[图形标] PWE | 子品牌名」；空间不足（<=640px 或加 .is-compact）隐藏 PWE 退化为「[图形标] | 子品牌名」。 */
+.pwe-subbrand {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  color: var(--pwe-ink);
+  text-decoration: none;
+  white-space: nowrap;
+  flex: none;
+}
+
+.pwe-subbrand-mark {
+  height: 28px;
+  width: auto;
+  display: block;
+  flex: none;
+}
+
+.pwe-subbrand-mark.is-light {
+  display: none;
+}
+
+:root[data-theme="light"] .pwe-subbrand-mark.is-dark {
+  display: none;
+}
+
+:root[data-theme="light"] .pwe-subbrand-mark.is-light {
+  display: block;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) .pwe-subbrand-mark.is-dark {
+    display: none;
+  }
+
+  :root:not([data-theme="dark"]) .pwe-subbrand-mark.is-light {
+    display: block;
+  }
+}
+
+.pwe-subbrand-parent {
+  margin-left: var(--pwe-space-2);
+  font-size: var(--pwe-fs-body-sm);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  color: var(--pwe-ink);
+}
+
+.pwe-subbrand-sep {
+  display: inline-block;
+  width: 1px;
+  height: 17px;
+  margin: 0 var(--pwe-space-3);
+  background: var(--pwe-line);
+  flex: none;
+}
+
+.pwe-subbrand-name {
+  font-size: var(--pwe-fs-body-sm);
+  font-weight: 500;
+  line-height: 1;
+  color: var(--pwe-ink);
+}
+
+.pwe-subbrand.is-compact .pwe-subbrand-parent {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .pwe-subbrand-parent {
+    display: none;
+  }
+
+  .pwe-subbrand-mark {
+    height: 24px;
+  }
+
+  .pwe-subbrand-sep {
+    height: 15px;
+    margin: 0 var(--pwe-space-2);
+  }
+}
